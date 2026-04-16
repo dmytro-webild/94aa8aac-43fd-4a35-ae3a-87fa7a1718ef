@@ -99,22 +99,22 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "p1",          name: "Smart Watch Series 5",          price: "$199",          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-unrecognizable-woman-dressed-beige-sportswear-wears-smartwatch-holds-bottle-fresh-water-takes-break-after-workout-faceless-sporty-female-model-feels-thirsty-training_273609-57744.jpg",          priceButtonProps: { text: "Add to Cart" }
+          id: "p1",          name: "Smart Watch Series 5",          price: "$199",          imageSrc: "http://img.b2bpic.net/free-photo/vertical-shot-unrecognizable-woman-dressed-beige-sportswear-wears-smartwatch-holds-bottle-fresh-water-takes-break-after-workout-faceless-sporty-female-model-feels-thirsty-training_273609-57744.jpg",          priceButtonProps: { text: "Buy Now" }
         },
         {
-          id: "p2",          name: "Pro Wireless Headphones",          price: "$149",          imageSrc: "http://img.b2bpic.net/free-photo/sound-producer-adjusting-volume-levels-home-studio-amplifier_482257-83377.jpg",          priceButtonProps: { text: "Add to Cart" }
+          id: "p2",          name: "Pro Wireless Headphones",          price: "$149",          imageSrc: "http://img.b2bpic.net/free-photo/sound-producer-adjusting-volume-levels-home-studio-amplifier_482257-83377.jpg",          priceButtonProps: { text: "Buy Now" }
         },
         {
-          id: "p3",          name: "Fast Charge Hub",          price: "$49",          imageSrc: "http://img.b2bpic.net/free-photo/white-wireless-earbuds-with-case_53876-96327.jpg",          priceButtonProps: { text: "Add to Cart" }
+          id: "p3",          name: "Fast Charge Hub",          price: "$49",          imageSrc: "http://img.b2bpic.net/free-photo/white-wireless-earbuds-with-case_53876-96327.jpg",          priceButtonProps: { text: "Buy Now" }
         },
         {
-          id: "p4",          name: "Pro Coffee Grinder",          price: "$89",          imageSrc: "http://img.b2bpic.net/free-photo/tool-used-coffee-machine-coffee-making-process_23-2150187522.jpg",          priceButtonProps: { text: "Add to Cart" }
+          id: "p4",          name: "Pro Coffee Grinder",          price: "$89",          imageSrc: "http://img.b2bpic.net/free-photo/tool-used-coffee-machine-coffee-making-process_23-2150187522.jpg",          priceButtonProps: { text: "Buy Now" }
         },
         {
-          id: "p5",          name: "Camera Gimbal V2",          price: "$299",          imageSrc: "http://img.b2bpic.net/free-photo/master-holds-new-screen-replacement-disassembled-smartphone-his-laboratory-tool-kit-with-instruments-laptop-front-him-white-table-space-your-text-right_346278-1201.jpg",          priceButtonProps: { text: "Add to Cart" }
+          id: "p5",          name: "Camera Gimbal V2",          price: "$299",          imageSrc: "http://img.b2bpic.net/free-photo/master-holds-new-screen-replacement-disassembled-smartphone-his-laboratory-tool-kit-with-instruments-laptop-front-him-white-table-space-your-text-right_346278-1201.jpg",          priceButtonProps: { text: "Buy Now" }
         },
         {
-          id: "p6",          name: "Ergo Stand Pro",          price: "$59",          imageSrc: "http://img.b2bpic.net/free-photo/agency-office-worker-virtual-remote-video-conference-with-accounting-manager-talking-about-business-plan-asian-team-leader-internet-online-call-conversation-with-agency-colleague_482257-38745.jpg",          priceButtonProps: { text: "Add to Cart" }
+          id: "p6",          name: "Ergo Stand Pro",          price: "$59",          imageSrc: "http://img.b2bpic.net/free-photo/agency-office-worker-virtual-remote-video-conference-with-accounting-manager-talking-about-business-plan-asian-team-leader-internet-online-call-conversation-with-agency-colleague_482257-38745.jpg",          priceButtonProps: { text: "Buy Now" }
         },
       ]}
       title="Trending Essentials"
